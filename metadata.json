@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MediSense AI",
+  "description": "An advanced patient assistant that uses real-time symptom analysis, medical search grounding, and live voice interaction to help patients track health and understand potential conditions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
